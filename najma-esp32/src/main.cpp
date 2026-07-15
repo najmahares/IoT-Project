@@ -157,8 +157,8 @@ void setup() {
   myServ.on("/", handleRoot);
   myServ.on("/on", handleMe);
   myServ.on("/scan", HTTP_POST, handleScan);
-  myServ.on("/set-delay", HTTP_POST, handleDelay);
-  myServ.on("/connect-target", HTTP_POST, handleConnection);
+  myServ.on("/delay", HTTP_POST, handleDelay);
+  myServ.on("/target", HTTP_POST, handleConnection);
   myServ.begin();
 }
 
